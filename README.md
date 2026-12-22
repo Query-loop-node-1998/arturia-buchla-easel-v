@@ -62,3 +62,4 @@ Adopt one habit from day one: record every minute of patching, even the failed o
 Arturia and Buchla Easel V are trademarks of their respective owners. This page is an independent, unofficial write-up and is not affiliated with or endorsed by Arturia.
 
 <!-- m:0d697e19d6 -->
+
